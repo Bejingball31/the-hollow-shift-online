@@ -2,7 +2,15 @@
   "name": "the-hollow-shift-online",
   "version": "1.0.0",
   "private": true,
-  "description": "WebSocket presence server for THE HOLLOW SHIFT online rooms",
-  "scripts": { "start": "node server.js" },
-  "dependencies": { "ws": "^8.18.0" }
+  "description": "WebSocket multiplayer presence server for The Hollow Shift",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
 }
